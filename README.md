@@ -36,3 +36,24 @@ def test_main_prints_greeting(capsys):
 main() # Calls the function
 assert capsys.readouterr().out.strip() == "Hello from ace-coding-pattern-py!"
 If you remove the main() line from the test, the import still succeeds. The assertion fails because the function never ran, so there is no printed greeting to compare.
+
+
+## Topics to Cover
+1. Math
+2. Bitwise
+3. Strings
+4. Conditions - if, elif, else, switch
+5. For, foreach, while
+6. Arrays 1D, 2D, 3D
+7. Overloading
+8. Encapsulation, Abstraction, Inheritance, Polymorphism (Compile time and run time)
+9. Methods
+10. Constructors
+11. Access Modifiers
+12. Interfaces
+13. Static, member, local
+14. Final
+15. Multithreading and locks
+16. Enums and Generics
+17. Try catch
+18. Autoboxing
